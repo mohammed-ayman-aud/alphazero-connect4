@@ -1,0 +1,15 @@
+{
+ "iters": 400,
+ "games": 128,
+ "sims": 100,
+ "steps": 150,
+ "batch": 256,
+ "buffer": 150000,
+ "lr": 0.002,
+ "channels": 64,
+ "blocks": 6,
+ "temp_moves": 12,
+ "out": "runs/main",
+ "seed": 0,
+ "max_hours": 2.5
+}

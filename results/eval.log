@@ -1,0 +1,21 @@
+uct 200 0.695
+uct 1000 0.792
+uct 5000 0.818
+{"ckpt": "ckpt_0000.pt", "net_evals": 0, "games": 0, "hours": 0.0, "policy_acc": 0.2675, "mcts64_acc": 0.5205}
+{"ckpt": "ckpt_0010.pt", "net_evals": 3358100, "games": 1280, "hours": 0.22093439956506095, "policy_acc": 0.561, "mcts64_acc": 0.6335}
+{"ckpt": "ckpt_0020.pt", "net_evals": 7554700, "games": 2560, "hours": 0.43077742093139226, "policy_acc": 0.57, "mcts64_acc": 0.638}
+{"ckpt": "ckpt_0030.pt", "net_evals": 12023800, "games": 3840, "hours": 0.6686053341627121, "policy_acc": 0.602, "mcts64_acc": 0.6765}
+{"ckpt": "ckpt_0040.pt", "net_evals": 16507800, "games": 5120, "hours": 0.9133171614011129, "policy_acc": 0.62, "mcts64_acc": 0.673}
+{"ckpt": "ckpt_0050.pt", "net_evals": 21006000, "games": 6400, "hours": 1.1645349294609493, "policy_acc": 0.65, "mcts64_acc": 0.696}
+{"ckpt": "ckpt_0060.pt", "net_evals": 25488800, "games": 7680, "hours": 1.3969603423277537, "policy_acc": 0.638, "mcts64_acc": 0.7115}
+{"ckpt": "ckpt_0070.pt", "net_evals": 30057100, "games": 8960, "hours": 1.6349891503651937, "policy_acc": 0.654, "mcts64_acc": 0.72}
+{"ckpt": "ckpt_0080.pt", "net_evals": 34651400, "games": 10240, "hours": 1.8577932198842366, "policy_acc": 0.6885, "mcts64_acc": 0.729}
+{"ckpt": "ckpt_0090.pt", "net_evals": 38947300, "games": 11520, "hours": 2.0711914943324197, "policy_acc": 0.6755, "mcts64_acc": 0.7345}
+{"ckpt": "ckpt_0100.pt", "net_evals": 43223500, "games": 12800, "hours": 2.2738061809539794, "policy_acc": 0.696, "mcts64_acc": 0.725}
+{"ckpt": "ckpt_0110.pt", "net_evals": 47616300, "games": 14080, "hours": 2.4918164417478774, "policy_acc": 0.6905, "mcts64_acc": 0.7435}
+{"ckpt": "ckpt_0111.pt", "net_evals": 48005500, "games": 14208, "hours": 2.511629192762905, "policy_acc": 0.6885, "mcts64_acc": 0.7385}
+tts 0 0.6885 0.8945
+tts 8 0.694 0.8995
+tts 32 0.721 0.921
+tts 128 0.753 0.936
+tts 512 0.7815 0.948

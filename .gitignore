@@ -1,0 +1,5 @@
+runs/
+__pycache__/
+solver/*.so
+web/dist/
+runs_main.log

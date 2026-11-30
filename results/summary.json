@@ -1,0 +1,198 @@
+{
+ "n_positions": 2000,
+ "baseline_random": 0.283072619047619,
+ "baseline_uct_rollout_200": {
+  "perfect_move_acc": 0.695,
+  "outcome_preserving_acc": 0.8845,
+  "by_stage": {
+   "early (8-12)": 0.5959821428571429,
+   "mid (13-20)": 0.7454981992797118,
+   "late (21-28)": 0.8671586715867159
+  },
+  "n": 2000
+ },
+ "baseline_uct_rollout_1000": {
+  "perfect_move_acc": 0.792,
+  "outcome_preserving_acc": 0.929,
+  "by_stage": {
+   "early (8-12)": 0.7020089285714286,
+   "mid (13-20)": 0.8451380552220888,
+   "late (21-28)": 0.9261992619926199
+  },
+  "n": 2000
+ },
+ "baseline_uct_rollout_5000": {
+  "perfect_move_acc": 0.818,
+  "outcome_preserving_acc": 0.9295,
+  "by_stage": {
+   "early (8-12)": 0.7321428571428571,
+   "mid (13-20)": 0.8679471788715486,
+   "late (21-28)": 0.948339483394834
+  },
+  "n": 2000
+ },
+ "learning_curve": [
+  {
+   "ckpt": "ckpt_0000.pt",
+   "net_evals": 0,
+   "games": 0,
+   "hours": 0.0,
+   "policy_acc": 0.2675,
+   "mcts64_acc": 0.5205
+  },
+  {
+   "ckpt": "ckpt_0010.pt",
+   "net_evals": 3358100,
+   "games": 1280,
+   "hours": 0.22093439956506095,
+   "policy_acc": 0.561,
+   "mcts64_acc": 0.6335
+  },
+  {
+   "ckpt": "ckpt_0020.pt",
+   "net_evals": 7554700,
+   "games": 2560,
+   "hours": 0.43077742093139226,
+   "policy_acc": 0.57,
+   "mcts64_acc": 0.638
+  },
+  {
+   "ckpt": "ckpt_0030.pt",
+   "net_evals": 12023800,
+   "games": 3840,
+   "hours": 0.6686053341627121,
+   "policy_acc": 0.602,
+   "mcts64_acc": 0.6765
+  },
+  {
+   "ckpt": "ckpt_0040.pt",
+   "net_evals": 16507800,
+   "games": 5120,
+   "hours": 0.9133171614011129,
+   "policy_acc": 0.62,
+   "mcts64_acc": 0.673
+  },
+  {
+   "ckpt": "ckpt_0050.pt",
+   "net_evals": 21006000,
+   "games": 6400,
+   "hours": 1.1645349294609493,
+   "policy_acc": 0.65,
+   "mcts64_acc": 0.696
+  },
+  {
+   "ckpt": "ckpt_0060.pt",
+   "net_evals": 25488800,
+   "games": 7680,
+   "hours": 1.3969603423277537,
+   "policy_acc": 0.638,
+   "mcts64_acc": 0.7115
+  },
+  {
+   "ckpt": "ckpt_0070.pt",
+   "net_evals": 30057100,
+   "games": 8960,
+   "hours": 1.6349891503651937,
+   "policy_acc": 0.654,
+   "mcts64_acc": 0.72
+  },
+  {
+   "ckpt": "ckpt_0080.pt",
+   "net_evals": 34651400,
+   "games": 10240,
+   "hours": 1.8577932198842366,
+   "policy_acc": 0.6885,
+   "mcts64_acc": 0.729
+  },
+  {
+   "ckpt": "ckpt_0090.pt",
+   "net_evals": 38947300,
+   "games": 11520,
+   "hours": 2.0711914943324197,
+   "policy_acc": 0.6755,
+   "mcts64_acc": 0.7345
+  },
+  {
+   "ckpt": "ckpt_0100.pt",
+   "net_evals": 43223500,
+   "games": 12800,
+   "hours": 2.2738061809539794,
+   "policy_acc": 0.696,
+   "mcts64_acc": 0.725
+  },
+  {
+   "ckpt": "ckpt_0110.pt",
+   "net_evals": 47616300,
+   "games": 14080,
+   "hours": 2.4918164417478774,
+   "policy_acc": 0.6905,
+   "mcts64_acc": 0.7435
+  },
+  {
+   "ckpt": "ckpt_0111.pt",
+   "net_evals": 48005500,
+   "games": 14208,
+   "hours": 2.511629192762905,
+   "policy_acc": 0.6885,
+   "mcts64_acc": 0.7385
+  }
+ ],
+ "test_time_scaling": [
+  {
+   "sims": 0,
+   "perfect_move_acc": 0.6885,
+   "outcome_preserving_acc": 0.8945,
+   "by_stage": {
+    "early (8-12)": 0.6696428571428571,
+    "mid (13-20)": 0.7022809123649459,
+    "late (21-28)": 0.7084870848708487
+   },
+   "n": 2000
+  },
+  {
+   "sims": 8,
+   "perfect_move_acc": 0.694,
+   "outcome_preserving_acc": 0.8995,
+   "by_stage": {
+    "early (8-12)": 0.6685267857142857,
+    "mid (13-20)": 0.7046818727490997,
+    "late (21-28)": 0.7453874538745388
+   },
+   "n": 2000
+  },
+  {
+   "sims": 32,
+   "perfect_move_acc": 0.721,
+   "outcome_preserving_acc": 0.921,
+   "by_stage": {
+    "early (8-12)": 0.6852678571428571,
+    "mid (13-20)": 0.7358943577430972,
+    "late (21-28)": 0.7933579335793358
+   },
+   "n": 2000
+  },
+  {
+   "sims": 128,
+   "perfect_move_acc": 0.753,
+   "outcome_preserving_acc": 0.936,
+   "by_stage": {
+    "early (8-12)": 0.7120535714285714,
+    "mid (13-20)": 0.7707082833133253,
+    "late (21-28)": 0.8339483394833949
+   },
+   "n": 2000
+  },
+  {
+   "sims": 512,
+   "perfect_move_acc": 0.7815,
+   "outcome_preserving_acc": 0.948,
+   "by_stage": {
+    "early (8-12)": 0.7332589285714286,
+    "mid (13-20)": 0.8031212484993998,
+    "late (21-28)": 0.8745387453874539
+   },
+   "n": 2000
+  }
+ ],
+ "final_ckpt": "ckpt_0111.pt"
+}

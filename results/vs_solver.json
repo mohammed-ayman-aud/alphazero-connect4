@@ -1,0 +1,359 @@
+{
+ "ckpt": "ckpt_0111.pt",
+ "sims": 800,
+ "moves": "44444456233333521655566263652221711117777",
+ "result": "network wins",
+ "log": [
+  {
+   "ply": 1,
+   "who": "network",
+   "col": 4,
+   "score": 1,
+   "best": 1,
+   "kept_win": true,
+   "perfect": true,
+   "secs": 689.2
+  },
+  {
+   "ply": 2,
+   "who": "solver",
+   "col": 4,
+   "score": -1,
+   "secs": 173.1
+  },
+  {
+   "ply": 3,
+   "who": "network",
+   "col": 4,
+   "score": 1,
+   "best": 1,
+   "kept_win": true,
+   "perfect": true,
+   "secs": 61.7
+  },
+  {
+   "ply": 4,
+   "who": "solver",
+   "col": 4,
+   "score": -1,
+   "secs": 69.8
+  },
+  {
+   "ply": 5,
+   "who": "network",
+   "col": 4,
+   "score": 1,
+   "best": 1,
+   "kept_win": true,
+   "perfect": true,
+   "secs": 62.5
+  },
+  {
+   "ply": 6,
+   "who": "solver",
+   "col": 4,
+   "score": -1,
+   "secs": 64.1
+  },
+  {
+   "ply": 7,
+   "who": "network",
+   "col": 5,
+   "score": 1,
+   "best": 1,
+   "kept_win": true,
+   "perfect": true,
+   "secs": 14.8
+  },
+  {
+   "ply": 8,
+   "who": "solver",
+   "col": 6,
+   "score": -1,
+   "secs": 0.8
+  },
+  {
+   "ply": 9,
+   "who": "network",
+   "col": 2,
+   "score": 1,
+   "best": 1,
+   "kept_win": true,
+   "perfect": true,
+   "secs": 2.2
+  },
+  {
+   "ply": 10,
+   "who": "solver",
+   "col": 3,
+   "score": -1,
+   "secs": 0.0
+  },
+  {
+   "ply": 11,
+   "who": "network",
+   "col": 3,
+   "score": 1,
+   "best": 1,
+   "kept_win": true,
+   "perfect": true,
+   "secs": 1.1
+  },
+  {
+   "ply": 12,
+   "who": "solver",
+   "col": 3,
+   "score": -1,
+   "secs": 0.0
+  },
+  {
+   "ply": 13,
+   "who": "network",
+   "col": 3,
+   "score": 1,
+   "best": 1,
+   "kept_win": true,
+   "perfect": true,
+   "secs": 0.8
+  },
+  {
+   "ply": 14,
+   "who": "solver",
+   "col": 3,
+   "score": -1,
+   "secs": 0.0
+  },
+  {
+   "ply": 15,
+   "who": "network",
+   "col": 5,
+   "score": 1,
+   "best": 1,
+   "kept_win": true,
+   "perfect": true,
+   "secs": 0.9
+  },
+  {
+   "ply": 16,
+   "who": "solver",
+   "col": 2,
+   "score": -1,
+   "secs": 0.0
+  },
+  {
+   "ply": 17,
+   "who": "network",
+   "col": 1,
+   "score": 1,
+   "best": 1,
+   "kept_win": true,
+   "perfect": true,
+   "secs": 0.7
+  },
+  {
+   "ply": 18,
+   "who": "solver",
+   "col": 6,
+   "score": -1,
+   "secs": 0.0
+  },
+  {
+   "ply": 19,
+   "who": "network",
+   "col": 5,
+   "score": 1,
+   "best": 1,
+   "kept_win": true,
+   "perfect": true,
+   "secs": 0.7
+  },
+  {
+   "ply": 20,
+   "who": "solver",
+   "col": 5,
+   "score": -1,
+   "secs": 0.0
+  },
+  {
+   "ply": 21,
+   "who": "network",
+   "col": 5,
+   "score": 1,
+   "best": 1,
+   "kept_win": true,
+   "perfect": true,
+   "secs": 0.7
+  },
+  {
+   "ply": 22,
+   "who": "solver",
+   "col": 6,
+   "score": -1,
+   "secs": 0.0
+  },
+  {
+   "ply": 23,
+   "who": "network",
+   "col": 6,
+   "score": 1,
+   "best": 1,
+   "kept_win": true,
+   "perfect": true,
+   "secs": 0.6
+  },
+  {
+   "ply": 24,
+   "who": "solver",
+   "col": 2,
+   "score": -1,
+   "secs": 0.0
+  },
+  {
+   "ply": 25,
+   "who": "network",
+   "col": 6,
+   "score": 1,
+   "best": 1,
+   "kept_win": true,
+   "perfect": true,
+   "secs": 0.7
+  },
+  {
+   "ply": 26,
+   "who": "solver",
+   "col": 3,
+   "score": -1,
+   "secs": 0.0
+  },
+  {
+   "ply": 27,
+   "who": "network",
+   "col": 6,
+   "score": 1,
+   "best": 1,
+   "kept_win": true,
+   "perfect": true,
+   "secs": 0.6
+  },
+  {
+   "ply": 28,
+   "who": "solver",
+   "col": 5,
+   "score": -1,
+   "secs": 0.0
+  },
+  {
+   "ply": 29,
+   "who": "network",
+   "col": 2,
+   "score": 1,
+   "best": 1,
+   "kept_win": true,
+   "perfect": true,
+   "secs": 0.4
+  },
+  {
+   "ply": 30,
+   "who": "solver",
+   "col": 2,
+   "score": -1,
+   "secs": 0.0
+  },
+  {
+   "ply": 31,
+   "who": "network",
+   "col": 2,
+   "score": 1,
+   "best": 1,
+   "kept_win": true,
+   "perfect": true,
+   "secs": 0.2
+  },
+  {
+   "ply": 32,
+   "who": "solver",
+   "col": 1,
+   "score": -1,
+   "secs": 0.0
+  },
+  {
+   "ply": 33,
+   "who": "network",
+   "col": 7,
+   "score": 1,
+   "best": 1,
+   "kept_win": true,
+   "perfect": true,
+   "secs": 0.2
+  },
+  {
+   "ply": 34,
+   "who": "solver",
+   "col": 1,
+   "score": -1,
+   "secs": 0.0
+  },
+  {
+   "ply": 35,
+   "who": "network",
+   "col": 1,
+   "score": 1,
+   "best": 1,
+   "kept_win": true,
+   "perfect": true,
+   "secs": 0.1
+  },
+  {
+   "ply": 36,
+   "who": "solver",
+   "col": 1,
+   "score": -1,
+   "secs": 0.0
+  },
+  {
+   "ply": 37,
+   "who": "network",
+   "col": 1,
+   "score": 1,
+   "best": 1,
+   "kept_win": true,
+   "perfect": true,
+   "secs": 0.0
+  },
+  {
+   "ply": 38,
+   "who": "solver",
+   "col": 7,
+   "score": -1,
+   "secs": 0.0
+  },
+  {
+   "ply": 39,
+   "who": "network",
+   "col": 7,
+   "score": 1,
+   "best": 1,
+   "kept_win": true,
+   "perfect": true,
+   "secs": 0.0
+  },
+  {
+   "ply": 40,
+   "who": "solver",
+   "col": 7,
+   "score": -1,
+   "secs": 0.0
+  },
+  {
+   "ply": 41,
+   "who": "network",
+   "col": 7,
+   "score": 1,
+   "best": 1,
+   "kept_win": true,
+   "perfect": true,
+   "secs": 0.0
+  }
+ ],
+ "board": "xxooox.\noooxxxx\nxxxooxo\noooxxox\nooxoxoo\nxxoxxox\n1234567"
+}
